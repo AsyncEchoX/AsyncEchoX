@@ -7,7 +7,7 @@ Hi, I’m **AsyncEcho** 👋 I study at **Jilin University (JLU)**. I build apps
 
 <p align="center">
   <img src="./assets/stack.webp" width="300" align="absmiddle" alt="Redis, Apache Kafka, MySQL and Docker">
-  <img src="https://count.getloli.com/get/@AsyncEchoX-github-profile?theme=moebooru&amp;scale=1.1" width="300" align="absmiddle" alt="AsyncEcho’s profile views" title="Profile views · Moe Counter">
+  <a href="https://github.com/search?q=author%3AAsyncEchoX+is%3Apublic&amp;type=commits"><img src="https://raw.githubusercontent.com/AsyncEchoX/AsyncEchoX/output/public-commits.svg" width="280" align="absmiddle" alt="AsyncEcho’s public commits" title="View public commits on default branches"></a>
 </p>
 
 ### <img src="./assets/terminal.png" width="24" align="absmiddle" alt=""> [CodeGenesis](https://github.com/AsyncEchoX/CodeGenesis) · AI web app builder
