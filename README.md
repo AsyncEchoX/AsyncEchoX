@@ -6,7 +6,8 @@
 Hi, I’m **AsyncEcho** 👋 I study at **Jilin University (JLU)**. I build apps with Java and Vue, with a focus on AI agents and real-time messaging.
 
 <p align="center">
-  <img src="./assets/stack.webp" width="300" alt="Redis, Apache Kafka, MySQL and Docker">
+  <img src="./assets/stack.webp" width="300" align="absmiddle" alt="Redis, Apache Kafka, MySQL and Docker">
+  <img src="https://count.getloli.com/get/@AsyncEchoX-github-profile?theme=moebooru&amp;scale=1.1" width="300" align="absmiddle" alt="AsyncEcho’s profile views" title="Profile views · Moe Counter">
 </p>
 
 ### <img src="./assets/terminal.png" width="24" align="absmiddle" alt=""> [CodeGenesis](https://github.com/AsyncEchoX/CodeGenesis) · AI web app builder
