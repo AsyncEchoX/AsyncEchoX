@@ -544,7 +544,7 @@
 <rect x="834" y="66" width="12" height="12" rx="3"/>
 </g>
 <rect class="moving" style="animation-name:eat13" x="802" y="34" width="12" height="12" rx="3" fill="#9decd6"/>
-<rect class="moving" style="animation-name:eat18" x="818" y="98" width="12" height="12" rx="3" fill="#087064"/>
+<rect class="moving" style="animation-name:eat18" x="818" y="98" width="12" height="12" rx="3" fill="#16a387"/>
 <rect class="moving" style="animation-name:eat19" x="818" y="82" width="12" height="12" rx="3" fill="#4dcca8"/>
 <rect class="moving" style="animation-name:eat25" x="834" y="2" width="12" height="12" rx="3" fill="#9decd6"/>
 <rect class="moving" style="animation-name:eat26" x="834" y="18" width="12" height="12" rx="3" fill="#9decd6"/>
@@ -554,7 +554,7 @@
 <rect x="2" y="124" width="844" height="5" rx="2" fill="#eaeef4"/>
 <rect class="meter" x="2.00" y="124" width="105.50" height="5" fill="#9decd6"/>
 <rect class="moving meter" style="animation-name:eat13" x="2.00" y="124" width="105.50" height="5" fill="#eaeef4"/>
-<rect class="meter" x="107.50" y="124" width="105.50" height="5" fill="#087064"/>
+<rect class="meter" x="107.50" y="124" width="105.50" height="5" fill="#16a387"/>
 <rect class="moving meter" style="animation-name:eat18" x="107.50" y="124" width="105.50" height="5" fill="#eaeef4"/>
 <rect class="meter" x="213.00" y="124" width="105.50" height="5" fill="#4dcca8"/>
 <rect class="moving meter" style="animation-name:eat19" x="213.00" y="124" width="105.50" height="5" fill="#eaeef4"/>
