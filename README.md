@@ -5,6 +5,10 @@
 
 Hi, I’m **AsyncEcho** 👋 I study at **Jilin University (JLU)**. I build apps with Java and Vue, with a focus on AI agents and real-time messaging.
 
+<p align="center">
+  <img src="./assets/stack.webp" width="300" alt="Redis, Apache Kafka, MySQL and Docker">
+</p>
+
 ### <img src="./assets/terminal.png" width="24" align="absmiddle" alt=""> [CodeGenesis](https://github.com/AsyncEchoX/CodeGenesis) · AI web app builder
 
 Start with “Build me a habit tracker.” Select the chart in the preview and ask for a weekly bar chart. You can compare any two versions and restore an earlier one.
@@ -32,3 +36,8 @@ Find a photo in your chat history by date or keyword. Long-press it to ask the A
 [All repositories](https://github.com/AsyncEchoX?tab=repositories) · [Stars](https://github.com/AsyncEchoX?tab=stars)
 
 </details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AsyncEchoX/AsyncEchoX/output/snake-dark.svg">
+  <img width="100%" alt="A pixel snake collecting my public GitHub contributions over the past year" src="https://raw.githubusercontent.com/AsyncEchoX/AsyncEchoX/output/snake-light.svg">
+</picture>
