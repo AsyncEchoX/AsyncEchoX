@@ -1,9 +1,9 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/dusk-mobile.png">
-  <img src="./assets/dusk.png" width="100%" alt="jcp05204-sudo · Java 后端与 AI Agent">
+  <img src="./assets/dusk.png" width="100%" alt="AsyncEcho · Java 后端与 AI Agent">
 </picture>
 
-你好 👋 我用 **Java** 写后端，用 **Vue** 做界面，关注 **AI Agent** 和即时通信。
+你好，我是 **AsyncEcho** 👋 我用 **Java** 写后端，用 **Vue** 做界面，关注 **AI Agent** 和即时通信。
 
 ### <img src="./assets/terminal.png" width="24" align="absmiddle" alt=""> [CodeGenesis](https://github.com/jcp05204-sudo/CodeGenesis) · AI 网页生成
 
