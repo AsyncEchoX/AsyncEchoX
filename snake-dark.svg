@@ -542,6 +542,7 @@
 <rect x="834" y="2" width="12" height="12" rx="3"/>
 <rect x="834" y="18" width="12" height="12" rx="3"/>
 <rect x="834" y="34" width="12" height="12" rx="3"/>
+<rect x="834" y="50" width="12" height="12" rx="3"/>
 </g>
 <rect class="moving" style="animation-name:eat13" x="786" y="34" width="12" height="12" rx="3" fill="#114742"/>
 <rect class="moving" style="animation-name:eat18" x="802" y="98" width="12" height="12" rx="3" fill="#22b69b"/>
