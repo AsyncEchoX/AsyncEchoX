@@ -176,6 +176,7 @@
 @keyframes eat31{0%,19.3354%{opacity:1}19.6835%,72.3418%{opacity:0}76.1392%,100%{opacity:1}}
 @keyframes eat34{0%,21.2342%{opacity:1}21.5823%,72.3418%{opacity:0}76.1392%,100%{opacity:1}}
 @keyframes eat35{0%,21.8671%{opacity:1}22.2152%,72.3418%{opacity:0}76.1392%,100%{opacity:1}}
+@keyframes eat42{0%,26.2975%{opacity:1}26.6456%,72.3418%{opacity:0}76.1392%,100%{opacity:1}}
 @keyframes eat43{0%,26.9304%{opacity:1}27.2785%,72.3418%{opacity:0}76.1392%,100%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.moving{animation:none!important}.segment,.meter{display:none}}
 </style>
@@ -559,34 +560,37 @@
 <rect class="moving" style="animation-name:eat31" x="818" y="18" width="12" height="12" rx="3" fill="#114742"/>
 <rect class="moving" style="animation-name:eat34" x="818" y="66" width="12" height="12" rx="3" fill="#107866"/>
 <rect class="moving" style="animation-name:eat35" x="818" y="82" width="12" height="12" rx="3" fill="#114742"/>
+<rect class="moving" style="animation-name:eat42" x="834" y="18" width="12" height="12" rx="3" fill="#114742"/>
 <rect class="moving" style="animation-name:eat43" x="834" y="2" width="12" height="12" rx="3" fill="#78f7d2"/>
 <rect x="2" y="124" width="844" height="5" rx="2" fill="#212936"/>
-<rect class="meter" x="2.00" y="124" width="64.92" height="5" fill="#114742"/>
-<rect class="moving meter" style="animation-name:eat13" x="2.00" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="66.92" y="124" width="64.92" height="5" fill="#114742"/>
-<rect class="moving meter" style="animation-name:eat21" x="66.92" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="131.85" y="124" width="64.92" height="5" fill="#22b69b"/>
-<rect class="moving meter" style="animation-name:eat22" x="131.85" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="196.77" y="124" width="64.92" height="5" fill="#114742"/>
-<rect class="moving meter" style="animation-name:eat23" x="196.77" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="261.69" y="124" width="64.92" height="5" fill="#78f7d2"/>
-<rect class="moving meter" style="animation-name:eat25" x="261.69" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="326.62" y="124" width="64.92" height="5" fill="#107866"/>
-<rect class="moving meter" style="animation-name:eat26" x="326.62" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="391.54" y="124" width="64.92" height="5" fill="#22b69b"/>
-<rect class="moving meter" style="animation-name:eat27" x="391.54" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="456.46" y="124" width="64.92" height="5" fill="#114742"/>
-<rect class="moving meter" style="animation-name:eat28" x="456.46" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="521.38" y="124" width="64.92" height="5" fill="#114742"/>
-<rect class="moving meter" style="animation-name:eat29" x="521.38" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="586.31" y="124" width="64.92" height="5" fill="#114742"/>
-<rect class="moving meter" style="animation-name:eat31" x="586.31" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="651.23" y="124" width="64.92" height="5" fill="#107866"/>
-<rect class="moving meter" style="animation-name:eat34" x="651.23" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="716.15" y="124" width="64.92" height="5" fill="#114742"/>
-<rect class="moving meter" style="animation-name:eat35" x="716.15" y="124" width="64.92" height="5" fill="#212936"/>
-<rect class="meter" x="781.08" y="124" width="64.92" height="5" fill="#78f7d2"/>
-<rect class="moving meter" style="animation-name:eat43" x="781.08" y="124" width="64.92" height="5" fill="#212936"/>
+<rect class="meter" x="2.00" y="124" width="60.29" height="5" fill="#114742"/>
+<rect class="moving meter" style="animation-name:eat13" x="2.00" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="62.29" y="124" width="60.29" height="5" fill="#114742"/>
+<rect class="moving meter" style="animation-name:eat21" x="62.29" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="122.57" y="124" width="60.29" height="5" fill="#22b69b"/>
+<rect class="moving meter" style="animation-name:eat22" x="122.57" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="182.86" y="124" width="60.29" height="5" fill="#114742"/>
+<rect class="moving meter" style="animation-name:eat23" x="182.86" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="243.14" y="124" width="60.29" height="5" fill="#78f7d2"/>
+<rect class="moving meter" style="animation-name:eat25" x="243.14" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="303.43" y="124" width="60.29" height="5" fill="#107866"/>
+<rect class="moving meter" style="animation-name:eat26" x="303.43" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="363.71" y="124" width="60.29" height="5" fill="#22b69b"/>
+<rect class="moving meter" style="animation-name:eat27" x="363.71" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="424.00" y="124" width="60.29" height="5" fill="#114742"/>
+<rect class="moving meter" style="animation-name:eat28" x="424.00" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="484.29" y="124" width="60.29" height="5" fill="#114742"/>
+<rect class="moving meter" style="animation-name:eat29" x="484.29" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="544.57" y="124" width="60.29" height="5" fill="#114742"/>
+<rect class="moving meter" style="animation-name:eat31" x="544.57" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="604.86" y="124" width="60.29" height="5" fill="#107866"/>
+<rect class="moving meter" style="animation-name:eat34" x="604.86" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="665.14" y="124" width="60.29" height="5" fill="#114742"/>
+<rect class="moving meter" style="animation-name:eat35" x="665.14" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="725.43" y="124" width="60.29" height="5" fill="#114742"/>
+<rect class="moving meter" style="animation-name:eat42" x="725.43" y="124" width="60.29" height="5" fill="#212936"/>
+<rect class="meter" x="785.71" y="124" width="60.29" height="5" fill="#78f7d2"/>
+<rect class="moving meter" style="animation-name:eat43" x="785.71" y="124" width="60.29" height="5" fill="#212936"/>
 <g class="moving segment" style="animation-delay:-15.808s"><rect x="-3.75" y="-3.75" width="7.5" height="7.5" rx="4" fill="#41c7f3"/>
 </g>
 <g class="moving segment" style="animation-delay:-15.912s"><rect x="-4.375" y="-4.375" width="8.75" height="8.75" rx="4" fill="#5d91fc"/>
